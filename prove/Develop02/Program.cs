@@ -47,3 +47,5 @@ class Program
         }
     }
 }
+//I added an aditional clear option that allowed you to clear what was on the journal list
+//I also added a quit option, and made sure the clear and quit double cheacked with users
